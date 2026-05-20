@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Estação Ferroviária de Rio Real — perspectivas do projeto de revitalização. Prefeitura Municipal de Rio Real / SEMURB.">
+    <meta name="author" content="Prefeitura Municipal de Rio Real / SEMURB">
+    <title>Estação Ferroviária · Rio Real / BA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ══════════════════════════════════════
+         NAVBAR — sem logos, tipografia pura
+    ══════════════════════════════════════ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-inner">
+            <span class="nav-project">Estação Ferroviária</span>
+            <span class="nav-city">Rio Real &thinsp;·&thinsp; BA</span>
+        </div>
+    </header>
+
+    <!-- ══════════════════════════════════════
+         HERO
+    ══════════════════════════════════════ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-bg-img"></div>
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-bg-vignette"></div>
+        </div>
+
+        <div class="hero-content">
+
+            <!-- Rio Real como elemento principal -->
+            <div class="hero-city">
+                <span class="hero-city-rule" aria-hidden="true"></span>
+                <span class="hero-city-name">Rio Real &nbsp;—&nbsp; Bahia</span>
+                <span class="hero-city-rule" aria-hidden="true"></span>
+            </div>
+
+            <!-- Título do projeto -->
+            <h1 class="hero-title">
+                <span class="hero-title-line1">Estação</span>
+                <span class="hero-title-line2">Ferroviária</span>
+            </h1>
+
+            <!-- Identificação institucional discreta -->
+            <div class="hero-institution">
+                <p class="hero-inst-main">Perspectiva do projeto de revitalização</p>
+                <p class="hero-inst-sub">Prefeitura Municipal de Rio Real &ensp;·&ensp; SEMURB</p>
+            </div>
+
+        </div>
+
+        <button class="hero-scroll" aria-label="Rolar para perspectivas do projeto" id="heroScroll">
+            <span class="hero-scroll-label">Explorar</span>
+            <span class="hero-scroll-track" aria-hidden="true">
+                <span class="hero-scroll-thumb"></span>
+            </span>
+        </button>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SEÇÃO DE PERSPECTIVAS
+    ══════════════════════════════════════ -->
+    <section class="gallery" id="gallery">
+
+        <!-- Cabeçalho -->
+        <div class="gallery-header" id="galleryHeader">
+            <div class="gallery-header-left">
+                <span class="gallery-label">Perspectivas do Projeto</span>
+                <h2 class="gallery-title">Visualização<br>Conceitual</h2>
+            </div>
+            <div class="gallery-header-right">
+                <p class="gallery-desc">
+                    Imagens renderizadas da proposta de revitalização da Estação
+                    Ferroviária de Rio Real — visualização conceitual do futuro da
+                    intervenção urbana no patrimônio histórico do município.
+                </p>
+                <span class="gallery-accent" aria-hidden="true"></span>
+            </div>
+        </div>
+
+        <!-- Carrossel -->
+        <div
+            class="carousel"
+            id="carousel"
+            role="region"
+            aria-label="Perspectivas do projeto da Estação Ferroviária"
+        >
+            <!-- Slides -->
+            <div class="carousel-track" id="carouselTrack" aria-live="polite">
+
+                <div class="slide active" data-index="0">
+                    <div class="slide-inner">
+                        <img
+                            src="assets/foto1.jpeg"
+                            alt="Estação Ferroviária de Rio Real — perspectiva 1"
+                            class="slide-img"
+                            loading="eager"
+                        >
+                    </div>
+                </div>
+
+                <div class="slide" data-index="1">
+                    <div class="slide-inner">
+                        <img
+                            src="assets/foto2.jpeg"
+                            alt="Estação Ferroviária de Rio Real — perspectiva 2"
+                            class="slide-img"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+
+                <div class="slide" data-index="2">
+                    <div class="slide-inner">
+                        <img
+                            src="assets/foto3.jpeg"
+                            alt="Estação Ferroviária de Rio Real — perspectiva 3"
+                            class="slide-img"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+
+                <div class="slide" data-index="3">
+                    <div class="slide-inner">
+                        <img
+                            src="assets/foto4.jpeg"
+                            alt="Estação Ferroviária de Rio Real — perspectiva 4"
+                            class="slide-img"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+
+                <div class="slide" data-index="4">
+                    <div class="slide-inner">
+                        <img
+                            src="assets/foto5.jpeg"
+                            alt="Estação Ferroviária de Rio Real — perspectiva 5"
+                            class="slide-img"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+
+                <div class="slide" data-index="5">
+                    <div class="slide-inner">
+                        <img
+                            src="assets/foto6.jpeg"
+                            alt="Estação Ferroviária de Rio Real — perspectiva 6"
+                            class="slide-img"
+                            loading="lazy"
+                        >
+                    </div>
+                </div>
+
+            </div>
+            <!-- /slides -->
+
+            <!-- Vinhetas -->
+            <div class="carousel-vig carousel-vig--top" aria-hidden="true"></div>
+            <div class="carousel-vig carousel-vig--bottom" aria-hidden="true"></div>
+
+            <!-- Setas -->
+            <button class="carousel-nav carousel-nav--prev" id="prevBtn" aria-label="Perspectiva anterior">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M15 19L8 12L15 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <button class="carousel-nav carousel-nav--next" id="nextBtn" aria-label="Próxima perspectiva">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+
+            <!-- Contador -->
+            <div class="carousel-counter" aria-label="Perspectiva atual">
+                <span class="counter-curr" id="counterCurr">01</span>
+                <span class="counter-sep" aria-hidden="true"></span>
+                <span class="counter-total">06</span>
+            </div>
+
+            <!-- Barra de progresso -->
+            <div class="carousel-progress" aria-hidden="true">
+                <div class="carousel-progress-fill" id="progressFill"></div>
+            </div>
+
+            <!-- Indicadores -->
+            <div class="carousel-dots" role="tablist" aria-label="Selecionar perspectiva">
+                <button class="dot dot--active" role="tab" data-index="0" aria-label="Perspectiva 1" aria-selected="true"></button>
+                <button class="dot" role="tab" data-index="1" aria-label="Perspectiva 2" aria-selected="false"></button>
+                <button class="dot" role="tab" data-index="2" aria-label="Perspectiva 3" aria-selected="false"></button>
+                <button class="dot" role="tab" data-index="3" aria-label="Perspectiva 4" aria-selected="false"></button>
+                <button class="dot" role="tab" data-index="4" aria-label="Perspectiva 5" aria-selected="false"></button>
+                <button class="dot" role="tab" data-index="5" aria-label="Perspectiva 6" aria-selected="false"></button>
+            </div>
+
+        </div>
+        <!-- /carousel -->
+
+    </section>
+
+    <!-- ══════════════════════════════════════
+         RODAPÉ — tipografia, sem logos
+    ══════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="footer-inner">
+
+            <div class="footer-heading">
+                <span class="footer-project">Estação Ferroviária</span>
+                <span class="footer-city">Rio Real / BA</span>
+            </div>
+
+            <div class="footer-info">
+                <p class="footer-line1">Prefeitura Municipal de Rio Real</p>
+                <p class="footer-line2">
+                    Secretaria Municipal de Obras e Serviços Urbanos &ensp;·&ensp; © 2026
+                </p>
+            </div>
+
+            <span class="footer-accent" aria-hidden="true"></span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
